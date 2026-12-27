@@ -9,7 +9,7 @@ Most of what's here runs in production or was used to make a real decision. Clie
 | Project | What it is | Stack |
 |---------|-----------|-------|
 | AI sales caller (private, client work) | A voice agent that makes live outbound sales calls, qualifies the prospect and hands interested ones to a person. It comes with a sales dashboard where a manager can listen in, whisper to the rep or take over a live call. | Python, realtime voice models over SIP, Railway |
-| [lumidian.ai](https://lumidian.ai) (private repo) | The Lumidian site. Its demos replay real recorded runs of our phone agent, website chat, quote engine and document parser. | Astro, TypeScript, Railway |
+| [lumidian.ai](https://lumidian.ai) (private repo) | The Lumidian site, with a sample of our platform you can click through. | Astro, TypeScript, Railway |
 | [defi-arb-bot](https://github.com/elkenturner/defi-arb-bot) | Can a new bot make money arbitraging DEX pools on Base? A quote-based scanner across Uniswap V3/V4 and Aerodrome, a safety gate that simulates honeypots and owner abuse on a local fork, and three days of on-chain history on what real arb bots earn. The answer was no for a new entrant, and the repo shows the numbers behind it. | Python, web3.py, Solidity, Foundry |
 | Foreman (private) | An always-on tech lead for AI coding agents: it writes the brief, runs Claude Code, judges the result and sends it back until it passes. | Python, Claude Code |
 | rodbot (private) | Self-hosted RAG chatbot that replaced a paid CustomGPT bot on a live company website. | Python, AnythingLLM, Docker, Railway |
