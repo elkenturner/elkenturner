@@ -1,6 +1,6 @@
 # Ken Turner
 
-Founder of [Lumidian](https://lumidian.ai). We find where AI pays in a business, then build it, run it, and prove it: phone agents, receptionists, quoting tools, CRMs, integrations and private AI.
+Founder of [Lumidian](https://lumidian.ai). Custom software and AI agents, built and run for you.
 
 Most of what's here runs in production or was used to make a real decision. Client work stays private, so those projects are described below with a walkthrough available on request.
 
